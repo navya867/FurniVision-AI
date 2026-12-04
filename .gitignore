@@ -1,0 +1,23 @@
+# Dataset and model artifacts
+datasets/
+runs/
+artifacts/
+*.pt
+*.onnx
+*.engine
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated local dataset config
+configs/roboflow_furniture.yaml
